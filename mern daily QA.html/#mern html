@@ -1,0 +1,207 @@
+* HTML : HTML is a hyper text markup langauage.
+        it is a standard markup language for creating a web page.
+        it describes a structure of a web page.
+
+* HTML is markup language its not a scripted also and programming langauage also
+because it is used to structure the content of webpage.
+
+* were in HTML the tags inside the program are not visible because the tags just gives a instructions
+to a browser so it hides themself that's why we don't see a tags 
+
+* in HTML the tags are interpeted
+
+ADVANTAGES OF HTML:
+* HTML syntax is simple and beginner friendly
+* helps structure webpage using tags
+* it supports multimedia can add images, audio, video, tables, links etc
+* it works with css and javascript , css adds styling and javascript adds functionality
+* tags like <header>, <footer>, <article> improves readability
+
+=> The <!DOCTYPE html> declaration defines that this document is an HTML5 document
+=> The <html> element is the root element of an HTML page
+=> The <head> element contains meta information about the HTML page
+=> The <title> element specifies a title for the HTML page 
+    (which is shown in the browser's title bar or in the page's tab)
+=> The <body> element defines the document's body, 
+    and is a container for all the visible contents, 
+    such as headings, paragraphs, images, hyperlinks, tables, lists, etc.
+=> The <h1> element defines a large heading
+=> The <p> element defines a paragraph
+
+* WHAT IS AN HTML ELEMENTS?
+=> An HTML element is defined by a start tag, some content, and an end tag:
+
+<tagname> Content goes here... </tagname>
+The HTML element is everything from the start tag to the end tag:
+
+<h1>My First Heading</h1>
+<p>My first paragraph.</p>
+
+* Nested HTML Elements
+=> HTML elements can be nested (this means that elements can contain other elements).
+
+All HTML documents consist of nested HTML elements.
+
+example :
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>My First Heading</h1>
+<p>My first paragraph.</p>
+
+</body>
+</html>
+explain the above whole program with the elements definations
+
+* HTML is Not Case Sensitive
+=> HTML tags are not case sensitive: <P> means the same as <p>.
+
+METADATA : means data about a data 
+meta = about 
+data = information
+=> information about webpage and meta don't have a ending tag
+ and meta will be given at head section only
+
+<div> -> used for a grouping bigger content 
+<span> -> used for styling small portions of text
+this both are non semantic tags
+
+differnce b/w block elements and inline elements
+
+    block elements                                  inline elements
+
+    *occupy a entire width of                        *it occupy only as much width it
+    a screen                                          is required
+
+    *it always force a line break                    *it do not force a line break
+
+    *when we have multiple block elements            *when we have multiple inline elements
+    it is placed one below other                       it is placed one next to other 
+    
+    *ex: <div>                                       *ex: <span>
+
+* SEMANTIC TAGS 
+=> the name of the tag itself is what is the conent of that
+we use this while designing webpage structure/layout
+
+tags are,
+
+<header> -> top section of webpage
+<nav> -> navigation links/menu
+<section> -> group of related content
+<article> -> independent content/article
+<aside> -> side content/sidebar
+<main> -> main content area
+<footer> -> bottom section
+
+* HTML Attributes
+All HTML elements can have attributes
+Attributes provide additional information about elements
+Attributes are always specified in the start tag
+Attributes usually come in name/value pairs like: name="value"
+The href Attribute
+The <a> tag defines a hyperlink. The href attribute specifies the URL of the page the link goes to:
+
+Example
+<a href="https://www.w3schools.com">Visit W3Schools</a>
+
+
+* HTML Formatting Elements
+=> which is used to change the appearence or style of text on a webpage
+Formatting elements were designed to display special types of text:
+
+1. <b> - Bold text
+2. <strong> - Important text
+3. <i> - Italic text
+4. <em> - Emphasized text
+5. <mark> - Marked text
+6. <small> - Smaller text
+7. <del> - Deleted text
+8. <ins> - Inserted text
+9. <sub> - Subscript text
+10. <sup> - Superscript text
+
+
+* HTML LINKS
+=> In html a link is used to connect one webpage to another webpage, file, website, email 
+html uses the <a> tag for LINKS
+
+    ex:
+        <a href = "https://www.google.com">google</a>
+
+        <a> -> anchor tag
+        href -> destination address of the link
+
+        types of a links
+        1. external link 
+        => opens another website 
+         <a href = "https://www.youtube.com">youtube</a> 
+
+        2. internal link 
+        => moves to another page inside the same website 
+            <a href = "about.html">About</a> 
+
+        3. email link 
+        => opens a given mail link 
+            <a href = "mailto:test@gamil.com">Send Mail</a> 
+* HTML LISTS
+=> HTML lists allow web developers to group a set of related items in lists. 
+
+1. Ordered list 
+2. Unordered list 
+3. Description list 
+
+1. ORDERED LIST 
+
+=> An ordered list starts with the <ol> tag. Each list item starts with the <li> tag.
+
+The list items will be marked with numbers by default:
+
+Example
+<ol>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ol> 
+
+2. UNORDERED LIST 
+
+=> An unordered list starts with the <ul> tag. Each list item starts with the <li> tag.
+
+The list items will be marked with bullets (small black circles) by default:
+
+Example
+<ul>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ul> 
+
+3. DESCRIPTION LIST 
+
+=> HTML also supports description lists.
+
+A description list is a list of terms, with a description of each term.
+
+The <dl> tag defines the description list, the <dt> tag defines the term (name), and the <dd> tag describes each term:
+
+Example
+<dl>
+  <dt>Coffee</dt>
+  <dd>- black hot drink</dd>
+  <dt>Milk</dt>
+  <dd>- white cold drink</dd>
+</dl>
+
+* FORMS 
+=> forms is used to collect the data from the user.
+it allows users to enter information like name, email, password, phone number etc 
+and that data to a server.
+
+* media 
+=> in html media refers to a multimedia conent that can be added to a webpage
+images
+video
+audio 
